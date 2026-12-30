@@ -1,3 +1,29 @@
 {
-  "items": []
+  "items": [
+    {
+      "name": "SK75 TMR",
+      "brand": "Womier",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Maxgaming",
+          "url": "https://www.maxgaming.gg/de/gaming-tastatur/womier-keyboard-sk75-tmr-he-kabellose-tastatur-schwarz"
+        },
+        {
+          "shop": "Womier",
+          "url": "https://womierkeyboard.com/collections/aluminum-keyboard/products/womier-sk75-tmr-magnetic-keyboard"
+        },
+        {
+          "shop": "Amazon",
+          "url": "https://www.amazon.de/dp/B0FV85GY1W"
+        }
+      ]
+    }
+  ]
 }

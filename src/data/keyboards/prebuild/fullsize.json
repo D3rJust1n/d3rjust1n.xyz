@@ -34,11 +34,98 @@
       "links": [
         {
           "shop": "Monacokeys",
-          "url": "https://monacokeys.de/en/products/neo98-prebuilt-98-mechanical-aluminium-keyboard-kit"
+          "url": "https://monacokeys.de/products/neo98-prebuilt-98-mechanical-aluminium-keyboard-kit?ref=hwnw"
         },
         {
           "shop": "Qwertykeys",
           "url": "https://www.qwertykeys.com/products/neo98-neo75-prebuilt-mechanical-keyboard?variant=48833345749235"
+        }
+      ]
+    },
+    {
+      "name": "QK100 Mk2",
+      "brand": "Qwertykeys",
+      "price": "200-250€",
+      "layout": [
+        "ISO",
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/qk100-mk2-prebuilt-fullsize-mechanical-aluminium-keyboard?ref=hwnw"
+        }
+      ]
+    },
+    {
+      "name": "KB70W",
+      "brand": "Sharkoon",
+      "price": "60-100€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "VIA",
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/sharkoon-officepal-kb70w-wireless-full-size-keyboard?ref=hwnw"
+        }
+      ]
+    },
+    {
+      "name": "Halo96 IO",
+      "brand": "Nuphy",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Nuphy",
+          "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43464055816301"
+        }
+      ]
+    },
+    {
+      "name": "AL98 Pro",
+      "brand": "Yunzii",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Yunzii",
+          "url": "https://www.yunzii.com/products/yunzii-al98-pro-dual-8k-wireless-aluminum-mechanical-keyboard?aff=12"
+        }
+      ]
+    },
+    {
+      "name": "TH99",
+      "brand": "Epomaker",
+      "price": "60-100€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Amazon",
+          "url": "https://amzn.to/4pxAkL0"
         }
       ]
     }

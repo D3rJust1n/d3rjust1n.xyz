@@ -20,25 +20,6 @@
       ]
     },
     {
-      "name": "Mass80",
-      "brand": "Milkyway",
-      "price": "250€ +",
-      "layout": [
-        "ISO",
-        "ANSI"
-      ],
-      "features": [
-        "VIA",
-        "QMK"
-      ],
-      "links": [
-        {
-          "shop": "Monacokeys",
-          "url": "https://monacokeys.de/products/mw-mass80-the-smartest-keyboard-with-interactive-screen"
-        }
-      ]
-    },
-    {
       "name": "QK80 MK2 Prebuilt",
       "brand": "Qwertykeys",
       "price": "250€ +",

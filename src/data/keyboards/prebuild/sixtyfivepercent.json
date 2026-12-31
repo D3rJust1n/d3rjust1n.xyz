@@ -12,8 +12,8 @@
       ],
       "links": [
         {
-          "shop": "Epomaker",
-          "url": "https://epomaker.de/products/epomaker-galaxy65"
+          "shop": "Amazon",
+          "url": "https://link.amazon/B08A4tBBk"
         }
       ]
     },
@@ -29,44 +29,6 @@
         {
           "shop": "Akkogear",
           "url": "https://akkogear.de/products/black-gold-3068b-plus-iso-mechanical-keyboard?ref=Akko22"
-        }
-      ]
-    },
-    {
-      "name": "AL68",
-      "brand": "Yunzii",
-      "price": "60-100€",
-      "layout": [
-        "ANSI"
-      ],
-      "features": [
-        "VIA"
-      ],
-      "links": [
-        {
-          "shop": "Yunzii",
-          "url": "https://www.yunzii.com/products/yunzii-al68-qmk-via-custom-mechanical-keyboard?aff=12"
-        },
-        {
-          "shop": "Amazon",
-          "url": "https://amzn.to/41M4tvN"
-        }
-      ]
-    },
-    {
-      "name": "AL65",
-      "brand": "Yunzii",
-      "price": "100-150€",
-      "layout": [
-        "ANSI"
-      ],
-      "features": [
-        "VIA"
-      ],
-      "links": [
-        {
-          "shop": "Yunzii",
-          "url": "https://www.yunzii.com/collections/yunzii-al-series-1/products/yunzii-al65-qmk-via-custom-hollow-mechanical-keyboard?aff=12"
         }
       ]
     },
@@ -89,6 +51,41 @@
         {
           "shop": "Divinikey",
           "url": "https://divinikey.com/products/qwertykeys-qk65mk3-keyboard"
+        }
+      ]
+    },
+    {
+      "name": "Nut65",
+      "brand": "Weikav",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "VIA",
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Keebforce",
+          "url": "https://keebforce.com/weikav-nut65/"
+        }
+      ]
+    },
+    {
+      "name": "Halo65 IO",
+      "brand": "Nuphy",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Nuphy",
+          "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43463940964461"
         }
       ]
     }

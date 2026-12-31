@@ -41,7 +41,8 @@
         "ANSI"
       ],
       "features": [
-        "VIA"
+        "VIA",
+        "Bluetooth"
       ],
       "links": [
         {
@@ -128,6 +129,102 @@
         {
           "shop": "Weikav",
           "url": "https://weikav.com/product/weikav-nut75/"
+        }
+      ]
+    },
+    {
+      "name": "B75 Pro",
+      "brand": "Yunzii",
+      "price": "60-100€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Amazon",
+          "url": "https://link.amazon/B0h2rTHZk"
+        },
+        {
+          "shop": "Yunzii",
+          "url": "https://www.yunzii.com/products/yunzii-b75-pro-wireless-mechanical-keyboard-iso-layout?aff=12"
+        }
+      ]
+    },
+    {
+      "name": "Neo75",
+      "brand": "Qwertykeys",
+      "price": "150-200€",
+      "layout": [
+        "ISO",
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/neo75-prebuilt-75-mechanical-aluminium-keyboard-kit"
+        }
+      ]
+    },
+    {
+      "name": "Evo75",
+      "brand": "Qwertykeys",
+      "price": "150-200€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "Bluetooth",
+        "VIA"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/evo75-75-fully-built-mechanical-aluminium-keyboard?ref=hwnw"
+        }
+      ]
+    },
+    {
+      "name": "Halo75 IO",
+      "brand": "Nuphy",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Nuphy",
+          "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43463941455981"
+        }
+      ]
+    },
+    {
+      "name": "M1 V5",
+      "brand": "Monsgeek",
+      "price": "100-150€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "VIA",
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "AliExpress",
+          "url": "https://s.click.aliexpress.com/e/_c4S1sNHE"
+        },
+        {
+          "shop": "Akko",
+          "url": "https://akkogear.de/products/monsgeek-m1-v5-via-custom-mechanical-keyboard?ref=Akko22"
         }
       ]
     }

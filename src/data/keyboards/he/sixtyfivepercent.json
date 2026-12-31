@@ -34,6 +34,22 @@
           "url": "https://akkogear.de/products/mod-68-he-magnetic-keyboard?ref=Akko22"
         }
       ]
+    },
+    {
+      "name": "Neo65 Sonic HE+",
+      "brand": "Qwertykeys",
+      "price": "100-150€",
+      "layout": [
+        "ISO",
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/neo65-sonic-he-65-aluminium-hall-effect-keyboard?ref=hwnw"
+        }
+      ]
     }
   ]
 }

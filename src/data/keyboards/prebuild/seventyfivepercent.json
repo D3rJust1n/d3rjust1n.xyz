@@ -152,6 +152,24 @@
           "url": "https://www.yunzii.com/products/yunzii-b75-pro-wireless-mechanical-keyboard-iso-layout?aff=12"
         }
       ]
+    },
+    {
+      "name": "Neo75",
+      "brand": "Qwertykeys",
+      "price": "150-200€",
+      "layout": [
+        "ISO",
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/neo75-prebuilt-75-mechanical-aluminium-keyboard-kit"
+        }
+      ]
     }
   ]
 }

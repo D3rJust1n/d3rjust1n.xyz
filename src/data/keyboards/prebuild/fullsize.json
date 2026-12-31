@@ -77,6 +77,23 @@
           "url": "https://monacokeys.de/products/sharkoon-officepal-kb70w-wireless-full-size-keyboard?ref=hwnw"
         }
       ]
+    },
+    {
+      "name": "Halo96 IO",
+      "brand": "Nuphy",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Nuphy",
+          "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43464055816301"
+        }
+      ]
     }
   ]
 }

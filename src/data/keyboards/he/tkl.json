@@ -1,3 +1,19 @@
 {
-  "items": []
+  "items": [
+    {
+      "name": "EZ80",
+      "brand": "IQUNIX",
+      "price": "250€ +",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "IQUNIX",
+          "url": "https://iqunix.com/products/iqunix-ez80-he"
+        }
+      ]
+    }
+  ]
 }

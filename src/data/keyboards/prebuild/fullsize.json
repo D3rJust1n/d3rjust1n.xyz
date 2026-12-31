@@ -41,6 +41,24 @@
           "url": "https://www.qwertykeys.com/products/neo98-neo75-prebuilt-mechanical-keyboard?variant=48833345749235"
         }
       ]
+    },
+    {
+      "name": "QK100 Mk2",
+      "brand": "Qwertykeys",
+      "price": "200-250€",
+      "layout": [
+        "ISO",
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/qk100-mk2-prebuilt-fullsize-mechanical-aluminium-keyboard?ref=hwnw"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "name": "Su66 Max",
+      "brand": "Everglide",
+      "price": "150-200€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "Keebforce",
+          "url": "https://keebforce.com/keebforce-everglide-su66-max/"
+        }
+      ]
+    },
+    {
+      "name": "AG60",
+      "brand": "Aula",
+      "price": "150-200€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "ozokeyboards",
+          "url": "https://www.ozokeyboards.com/de/products/aula-ag60-star-pro-gaming-rt-magnetic-mechanical-keyboard"
+        },
+        {
+          "shop": "Keebforce",
+          "url": "https://keebforce.com/aula-ag60/"
+        }
+      ]
+    },
+    {
+      "name": "EV63",
+      "brand": "IQUNIX",
+      "price": "150-200€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "IQUNIX",
+          "url": "https://iqunix.com/products/iqunix-ev63-hall-effect-keyboard"
+        }
+      ]
+    }
+  ]
+}

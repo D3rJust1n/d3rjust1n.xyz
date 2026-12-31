@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "name": "Su75 Pro",
+      "brand": "Everglide",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "Keebforce",
+          "url": "https://keebforce.com/su75-pro/"
+        }
+      ]
+    }
+  ]
+}

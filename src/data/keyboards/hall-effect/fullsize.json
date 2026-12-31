@@ -1,3 +1,21 @@
 {
-  "items": []
+  "items": [
+    {
+      "name": "M2 V5 HE",
+      "brand": "Monsgeek",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Akko",
+          "url": "https://akkogear.de/products/monsgeek-m2-v5-he-magnetic-keyboard?ref=Akko22"
+        }
+      ]
+    }
+  ]
 }

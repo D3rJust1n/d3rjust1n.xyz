@@ -71,6 +71,23 @@
           "url": "https://keebforce.com/weikav-nut65/"
         }
       ]
+    },
+    {
+      "name": "Halo65 IO",
+      "brand": "Nuphy",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Nuphy",
+          "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43463940964461"
+        }
+      ]
     }
   ]
 }

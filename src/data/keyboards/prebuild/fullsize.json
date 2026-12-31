@@ -111,6 +111,23 @@
           "url": "https://www.yunzii.com/products/yunzii-al98-pro-dual-8k-wireless-aluminum-mechanical-keyboard?aff=12"
         }
       ]
+    },
+    {
+      "name": "TH99",
+      "brand": "Epomaker",
+      "price": "60-100€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Amazon",
+          "url": "https://amzn.to/4pxAkL0"
+        }
+      ]
     }
   ]
 }

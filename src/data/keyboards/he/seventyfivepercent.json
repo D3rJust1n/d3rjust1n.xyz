@@ -33,6 +33,27 @@
           "url": "https://link.amazon/B0095PwGj"
         }
       ]
+    },
+    {
+      "name": "M1 V5 TMR",
+      "brand": "Monsgeek",
+      "price": "150-200€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "AliExpress",
+          "url": "https://s.click.aliexpress.com/e/_c4pKmhTq"
+        },
+        {
+          "shop": "Akko",
+          "url": "https://akkogear.de/products/monsgeek-m1-v5-tmr-magnetic-keyboardhttps://akkogear.de/products/monsgeek-m1-v5-tmr-magnetic-keyboard?ref=Akko22"
+        }
+      ]
     }
   ]
 }

@@ -205,6 +205,28 @@
           "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43463941455981"
         }
       ]
+    },
+    {
+      "name": "M1 V5",
+      "brand": "Monsgeek",
+      "price": "100-150€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "VIA",
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "AliExpress",
+          "url": "https://s.click.aliexpress.com/e/_c4S1sNHE"
+        },
+        {
+          "shop": "Akko",
+          "url": "https://akkogear.de/products/monsgeek-m1-v5-via-custom-mechanical-keyboard?ref=Akko22"
+        }
+      ]
     }
   ]
 }

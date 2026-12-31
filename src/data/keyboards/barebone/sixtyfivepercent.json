@@ -9,7 +9,7 @@
         "ANSI"
       ],
       "features": [
-        "Bluetooth",
+        "Wireless",
         "VIA"
       ],
       "links": [
@@ -33,7 +33,7 @@
       ],
       "features": [
         "VIA",
-        "Bluetooth"
+        "Wireless"
       ],
       "links": [
         {

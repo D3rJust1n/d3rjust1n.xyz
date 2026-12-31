@@ -28,7 +28,7 @@ export const keyboardSchema =  fields.array(
       options: [
         { label: 'VIA', value: 'VIA' },
         { label: 'QMK', value: 'QMK' },
-        { label: 'Bluetooth', value: 'Bluetooth' },
+        { label: 'Wireless', value: 'Wireless' },
       ],
     }),
     links: fields.array(

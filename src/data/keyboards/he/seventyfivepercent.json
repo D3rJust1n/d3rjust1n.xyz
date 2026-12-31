@@ -54,6 +54,25 @@
           "url": "https://akkogear.de/products/monsgeek-m1-v5-tmr-magnetic-keyboardhttps://akkogear.de/products/monsgeek-m1-v5-tmr-magnetic-keyboard?ref=Akko22"
         }
       ]
+    },
+    {
+      "name": "MOD 007 V5 HE",
+      "brand": "Akko",
+      "price": "200-250€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "AliExpress",
+          "url": "https://s.click.aliexpress.com/e/_c41BAhks"
+        },
+        {
+          "shop": "Akko",
+          "url": "https://akkogear.de/products/mod-007b-v5-he-magnetic-switch-keyboardhttps://akkogear.de/products/mod-007b-v5-he-magnetic-switch-keyboard?ref=Akko22"
+        }
+      ]
     }
   ]
 }

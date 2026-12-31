@@ -59,6 +59,24 @@
           "url": "https://monacokeys.de/products/qk100-mk2-prebuilt-fullsize-mechanical-aluminium-keyboard?ref=hwnw"
         }
       ]
+    },
+    {
+      "name": "KB70W",
+      "brand": "Sharkoon",
+      "price": "60-100€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "VIA",
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/sharkoon-officepal-kb70w-wireless-full-size-keyboard?ref=hwnw"
+        }
+      ]
     }
   ]
 }

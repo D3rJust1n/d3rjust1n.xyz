@@ -42,7 +42,7 @@
       ],
       "features": [
         "VIA",
-        "Bluetooth"
+        "Wireless"
       ],
       "links": [
         {
@@ -140,7 +140,7 @@
         "ISO"
       ],
       "features": [
-        "Bluetooth"
+        "Wireless"
       ],
       "links": [
         {
@@ -162,7 +162,7 @@
         "ANSI"
       ],
       "features": [
-        "Bluetooth"
+        "Wireless"
       ],
       "links": [
         {
@@ -179,7 +179,7 @@
         "ISO"
       ],
       "features": [
-        "Bluetooth",
+        "Wireless",
         "VIA"
       ],
       "links": [
@@ -197,7 +197,7 @@
         "ANSI"
       ],
       "features": [
-        "Bluetooth"
+        "Wireless"
       ],
       "links": [
         {
@@ -215,7 +215,7 @@
       ],
       "features": [
         "VIA",
-        "Bluetooth"
+        "Wireless"
       ],
       "links": [
         {

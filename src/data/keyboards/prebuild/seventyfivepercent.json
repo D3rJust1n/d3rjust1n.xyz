@@ -41,7 +41,8 @@
         "ANSI"
       ],
       "features": [
-        "VIA"
+        "VIA",
+        "Bluetooth"
       ],
       "links": [
         {
@@ -128,6 +129,27 @@
         {
           "shop": "Weikav",
           "url": "https://weikav.com/product/weikav-nut75/"
+        }
+      ]
+    },
+    {
+      "name": "B75 Pro",
+      "brand": "Yunzii",
+      "price": "60-100€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Amazon",
+          "url": "https://link.amazon/B0h2rTHZk"
+        },
+        {
+          "shop": "Yunzii",
+          "url": "https://www.yunzii.com/products/yunzii-b75-pro-wireless-mechanical-keyboard-iso-layout?aff=12"
         }
       ]
     }

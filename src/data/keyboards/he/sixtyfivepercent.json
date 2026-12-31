@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "AE68 Max",
+      "brand": "Everglide",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "Keebforce",
+          "url": "https://keebforce.com/everglide-ae68-max/"
+        }
+      ]
+    },
+    {
+      "name": "MOD68 HE",
+      "brand": "Akko",
+      "price": "60-100€",
+      "layout": [
+        "ISO",
+        "ANSI"
+      ],
+      "features": [],
+      "links": [
+        {
+          "shop": "AliExpress",
+          "url": "https://s.click.aliexpress.com/e/_c3HRU73Q"
+        },
+        {
+          "shop": "Akko",
+          "url": "https://akkogear.de/products/mod-68-he-magnetic-keyboard?ref=Akko22"
+        }
+      ]
+    }
+  ]
+}

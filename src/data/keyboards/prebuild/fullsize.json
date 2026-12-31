@@ -94,6 +94,23 @@
           "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43464055816301"
         }
       ]
+    },
+    {
+      "name": "AL98 Pro",
+      "brand": "Yunzii",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Yunzii",
+          "url": "https://www.yunzii.com/products/yunzii-al98-pro-dual-8k-wireless-aluminum-mechanical-keyboard?aff=12"
+        }
+      ]
     }
   ]
 }

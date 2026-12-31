@@ -188,6 +188,23 @@
           "url": "https://monacokeys.de/products/evo75-75-fully-built-mechanical-aluminium-keyboard?ref=hwnw"
         }
       ]
+    },
+    {
+      "name": "Halo75 IO",
+      "brand": "Nuphy",
+      "price": "100-150€",
+      "layout": [
+        "ANSI"
+      ],
+      "features": [
+        "Bluetooth"
+      ],
+      "links": [
+        {
+          "shop": "Nuphy",
+          "url": "https://nuphy.com/products/nuphy-halo-v2-io?variant=43463941455981"
+        }
+      ]
     }
   ]
 }

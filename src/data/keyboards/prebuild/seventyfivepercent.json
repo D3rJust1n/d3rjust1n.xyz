@@ -170,6 +170,24 @@
           "url": "https://monacokeys.de/products/neo75-prebuilt-75-mechanical-aluminium-keyboard-kit"
         }
       ]
+    },
+    {
+      "name": "Evo75",
+      "brand": "Qwertykeys",
+      "price": "150-200€",
+      "layout": [
+        "ISO"
+      ],
+      "features": [
+        "Bluetooth",
+        "VIA"
+      ],
+      "links": [
+        {
+          "shop": "Monacokeys",
+          "url": "https://monacokeys.de/products/evo75-75-fully-built-mechanical-aluminium-keyboard?ref=hwnw"
+        }
+      ]
     }
   ]
 }
